@@ -1,0 +1,47 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Azure Certification Paths" id="azure-certs">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Microsoft Azure Certification Paths by Role" style="text;html=1;fontSize=22;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="260" y="10" width="560" height="40" as="geometry"/></mxCell>
+        <mxCell id="h1" value="Fundamentals" style="text;html=1;fontStyle=1;fontSize=14;align=center;" vertex="1" parent="1"><mxGeometry x="140" y="60" width="160" height="30" as="geometry"/></mxCell>
+        <mxCell id="h2" value="Associate" style="text;html=1;fontStyle=1;fontSize=14;align=center;" vertex="1" parent="1"><mxGeometry x="400" y="60" width="160" height="30" as="geometry"/></mxCell>
+        <mxCell id="h3" value="Expert" style="text;html=1;fontStyle=1;fontSize=14;align=center;" vertex="1" parent="1"><mxGeometry x="660" y="60" width="160" height="30" as="geometry"/></mxCell>
+
+        <mxCell id="r1" value="Administrator" style="text;html=1;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="20" y="115" width="100" height="30" as="geometry"/></mxCell>
+        <mxCell id="r2" value="Developer" style="text;html=1;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="20" y="215" width="100" height="30" as="geometry"/></mxCell>
+        <mxCell id="r3" value="Security" style="text;html=1;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="20" y="315" width="100" height="30" as="geometry"/></mxCell>
+        <mxCell id="r4" value="Data" style="text;html=1;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="20" y="430" width="100" height="30" as="geometry"/></mxCell>
+        <mxCell id="r5" value="AI" style="text;html=1;fontStyle=1;align=left;" vertex="1" parent="1"><mxGeometry x="20" y="575" width="100" height="30" as="geometry"/></mxCell>
+
+        <mxCell id="az900" value="AZ-900&lt;br&gt;Azure Fundamentals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="140" y="160" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="sc900" value="SC-900&lt;br&gt;Security, Compliance &amp;amp; Identity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="140" y="300" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="dp900" value="DP-900&lt;br&gt;Data Fundamentals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="140" y="425" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="ai900" value="AI-900&lt;br&gt;AI Fundamentals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="140" y="560" width="160" height="60" as="geometry"/></mxCell>
+
+        <mxCell id="az104" value="AZ-104&lt;br&gt;Azure Administrator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="400" y="100" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="az204" value="AZ-204&lt;br&gt;Azure Developer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="400" y="200" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="az500" value="AZ-500&lt;br&gt;Security Engineer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="400" y="300" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="dp300" value="DP-300&lt;br&gt;Database Administrator" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="400" y="395" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="dp700" value="DP-700&lt;br&gt;Fabric Data Engineer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="400" y="480" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="ai102" value="AI-102&lt;br&gt;Azure AI Engineer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="400" y="560" width="160" height="60" as="geometry"/></mxCell>
+
+        <mxCell id="az305" value="AZ-305&lt;br&gt;Solutions Architect Expert" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="660" y="100" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="az400" value="AZ-400&lt;br&gt;DevOps Engineer Expert" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="660" y="200" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="sc100" value="SC-100&lt;br&gt;Cybersecurity Architect Expert" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="660" y="300" width="160" height="60" as="geometry"/></mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="az900" target="az104"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="az900" target="az204"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="sc900" target="az500"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dp900" target="dp300"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="dp900" target="dp700"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="ai900" target="ai102"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="az104" target="az305"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="az104" target="az400"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="az204" target="az400"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="az500" target="sc100"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
