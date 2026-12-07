@@ -1,0 +1,25 @@
+{
+	"mcpServersInactive": {
+		"firecrawl-http": {
+			"url": "https://mcp.firecrawl.dev/v2/mcp",
+			"type": "http",
+			"headers": {
+				"Authorization": "Bearer ${FIRECRAWL_API_KEY}"
+			}	
+		},
+		"draw-io-mcp-http": {
+			"url": "https://mcp.draw.io/mcp",
+			"type": "http"
+		}
+	},	
+	"mcpServers": {
+		"drawio-stdio": {
+			"type": "stdio",
+			"command": "C:/Program Files/nodejs/npx",
+			"args": [
+				"-y",
+				"@drawio/mcp"
+			]
+		}
+	}
+}
