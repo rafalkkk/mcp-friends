@@ -1,0 +1,14 @@
+{
+	"mcpServers": {
+		"path-fixer-stdio": {
+			"type": "stdio",
+			"command": "uv",
+			"args": [
+				"run",
+				"--directory",
+				"C:/MCP/day-bonus",
+				"path_fixer.py"
+			]
+		}
+	}
+}

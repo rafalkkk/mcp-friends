@@ -1,0 +1,6 @@
+[project]
+name = "day-bonus"
+version = "0.1.0"
+description = "stdio MCP server that repairs damaged Windows PATH entries"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2"]

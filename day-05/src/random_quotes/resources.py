@@ -1,0 +1,32 @@
+QUOTES: dict[str, list[str]] = {
+    "Corporate Golden Slang": [
+        "Let's circle back once this idea has completed its stakeholder onboarding.",
+        "We should move the needle before it asks for a performance review.",
+        "Let's take this offline; the meeting room has enough bandwidth issues already.",
+        "I'll put a pin in it, right next to the other pins holding this roadmap together.",
+        "We need to align on alignment before we can align the teams.",
+        "Let's leverage our synergies; they seem to be the only thing here with leverage.",
+        "Can we socialize this proposal before it starts asking for a budget?",
+        "Let's touch base; apparently the spreadsheet is feeling emotionally distant.",
+    ],
+    "Meeting Survival": [
+        "If this meeting were an email, it would have requested a follow-up meeting.",
+        "I have no objections, only questions wearing business-casual clothes.",
+        "Let's keep this brief; my calendar has started charging overtime.",
+        "Could we park that thought? The parking lot is now our largest department.",
+        "I support the next steps, especially the step where we write them down.",
+        "Let's give everyone a moment to reflect, and the mute button a moment to work.",
+        "We are making great time, if time is measured in slides per decision.",
+        "I'll take that action item; it seems to have taken me already.",
+    ],
+    "Corporate Wisdom": [
+        "A good roadmap is like office coffee: everyone wants a strong one, nobody knows who made it.",
+        "Don't boil the ocean; the project plan only has a mug-sized budget.",
+        "Measure twice, cut once, and schedule three meetings to approve the scissors.",
+        "Keep your eyes on the prize and your calendar away from the prize committee.",
+        "A pivot is just a turn with a very enthusiastic status update.",
+        "When the ball is in your court, check whether Legal has approved the court.",
+        "Think outside the box, but make sure the box is on the approved slide template.",
+        "If you want to go fast, go alone; if you want consensus, send a calendar invite.",
+    ],
+}
