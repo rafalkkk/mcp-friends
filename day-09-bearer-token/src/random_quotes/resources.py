@@ -1,0 +1,32 @@
+QUOTES = {
+    "corpo_golden_slang": [
+        "Let's take a step back, look at the bigger picture, and come back with clear next steps.",
+        "It would be good to align our perspectives before we move forward.",
+        "Can we scale this up to the strategic level?",
+        "Let's take this offline and come back with a concrete proposal after the meeting.",
+        "We need a single source of truth and clear ownership.",
+        "Let's do a quick alignment to avoid creating unnecessary silos.",
+        "This is a good topic for a separate deep dive, but first let's set our priorities.",
+        "Let's close the loop and make sure we're all on the same page.",
+    ],
+    "work_memes": [
+        "My inbox has more plotlines than a good TV series, but no season finale in sight.",
+        "This meeting could have been an email, but apparently the email wanted to be a meeting.",
+        "Today's plan: open a task, stare at it, and call that progress.",
+        "A deadline is like an alarm: the longer you ignore it, the louder it gets.",
+        "My calendar says I'm free. My calendar clearly hasn't checked my calendar.",
+        "I multitasked today: I procrastinated on three different tasks at once.",
+        "A coffee break is my short-term recovery plan.",
+        "Status: in progress. Progress toward what? Depends on your perspective.",
+    ],
+    "crazy_comparisons_and_advice": [
+        "Don't put all your tasks in one basket—unless it's vacuum-sealed; at least there'll be less room for chaos.",
+        "Treat feedback like a mirror: take a look, but don't try to move in.",
+        "If a project isn't going anywhere, check whether the handbrake is on.",
+        "Don't burn bridges—they might be the only route to the next sprint.",
+        "Before you try to catch two birds with one stone, make sure they aren't two extra tasks.",
+        "When life gives you lemons, check whether there's already a ticket for them in the backlog.",
+        "Don't count your chickens before they hatch—first make sure the bear has approved the scope.",
+        "The early bird gets to join the daily before coffee. That's not always an advantage.",
+    ],
+}

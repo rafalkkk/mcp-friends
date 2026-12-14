@@ -1,0 +1,28 @@
+{
+  "tokens": [
+    {
+      "token": "q7M2xP9a",
+      "valid_from": "2026-01-01",
+      "valid_until": "2027-12-31",
+      "permissions": ["RANDOM_QUOTES_PERM"]
+    },
+    {
+      "token": "dB8kN3vQ",
+      "valid_from": "2026-01-01",
+      "valid_until": "2026-12-31",
+      "permissions": ["DATABASE_PERM"]
+    },
+    {
+      "token": "eXp1r3dQ",
+      "valid_from": "2025-01-01",
+      "valid_until": "2026-10-31",
+      "permissions": ["RANDOM_QUOTES_PERM"]
+    },
+    {
+      "token": "fUtUr3D9",
+      "valid_from": "2027-01-01",
+      "valid_until": "2027-12-31",
+      "permissions": ["DATABASE_PERM"]
+    }
+  ]
+}
