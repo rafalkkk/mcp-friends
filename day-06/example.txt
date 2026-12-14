@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Run a query against a SQLite database and print a limited number of rows."""
+
+import argparse
+import csv
+import sqlite3
+import sys
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("database", help="path to the SQLite database file")
+    parser.add_argument("query", help="SQL query to execute")
+    parser.add_argument("limit", type=int, help="maximum number of rows to return")
+    args = parser.parse_args()
+
+    if args.limit < 0:
+        print("Error: row limit must be zero or greater")
+        print("Rows returned: 0")
+        return 1
+
+    try:
+        with sqlite3.connect(args.database) as connection:
+            cursor = connection.execute(args.query)
+            rows = cursor.fetchmany(args.limit)
+            if cursor.description is not None:
+                writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+                writer.writerow(column[0] for column in cursor.description)
+                writer.writerows(rows)
+    except sqlite3.Error as error:
+        print(f"Error: {error}")
+        print("Rows returned: 0")
+        return 1
+
+    print(f"Rows returned: {len(rows)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

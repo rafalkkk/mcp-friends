@@ -1,0 +1,12 @@
+{
+	"mcpServers": {
+		"Random-Quotes-STDIO": {
+			"type": "stdio",
+			"command": "uv",
+			"args": [
+				"run",
+				"random-quotes"
+			]
+		}
+	}
+}
