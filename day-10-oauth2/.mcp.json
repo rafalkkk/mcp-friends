@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "random-quotes-api": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/random_quotes/mcp"
+    },
+    "database-api": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/database/mcp"
+    }
+  }
+}

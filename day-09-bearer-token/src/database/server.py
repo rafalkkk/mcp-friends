@@ -6,7 +6,7 @@ from typing import Any
 from fastmcp import FastMCP
 from fastmcp.exceptions import ToolError
 
-DATABASE_PATH = Path(__file__).resolve().parents[3] / "00-my-tools" / "wizard_shop.sqlite3"
+DATABASE_PATH = Path(__file__).resolve().parents[3] / "wizard_shop.db"
 MAX_ROW_LIMIT = 1000
 
 mcp = FastMCP("Wizard Shop Database")

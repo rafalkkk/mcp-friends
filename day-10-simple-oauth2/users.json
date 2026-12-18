@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "github_id": 93187510,
+      "username": "rafalkkk",
+      "permissions": [
+        "RANDOM_QUOTES_PERM",
+        "DATABASES_PERM"
+      ]
+    }
+  ]
+}

@@ -159,7 +159,7 @@ class BearerTokenMiddleware:
             await self.app(scope, receive, send)
             return
 
-        # Permissions are required - we need to extract the bearer token
+        # Permissions are required - we need to extract the bearer token  authorization: bearer 7q3kkzxcudf3
         authorization = Headers(scope=scope).get("authorization", "")
         if not authorization:
             await self._reject(scope, receive, send, "missing bearer token")
